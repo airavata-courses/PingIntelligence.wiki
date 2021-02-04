@@ -6,7 +6,7 @@ This project provides a user interface to upload photos to the archive on remote
 
 **Languages Used:**
 1. Front-End: _React.JS_
-2. Back-End: _Java, Python, Node.js_****
+2. Back-End: _Java, Python, Node.js_
 
 
 ## Napkin Diagram
