@@ -14,10 +14,10 @@ This project provides a user interface to upload photos to the archive on remote
 
 
 ## Architecture Diagram
-![Architecture](https://github.com/airavata-courses/PingIntelligence/blob/contributor_sudip/Design_Documents/architecture.png)
+![Architecture](https://github.com/airavata-courses/PingIntelligence/blob/main/Design_Documents/architecture.png)
 
 ## User Journey Diagram
-![Journey](https://github.com/airavata-courses/PingIntelligence/blob/contributor_sudip/Design_Documents/user_journey_diagram.png)
+![Journey](https://github.com/airavata-courses/PingIntelligence/blob/main/Design_Documents/user_journey_diagram.png)
 
 
 ## Team Introduction
