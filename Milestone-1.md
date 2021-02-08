@@ -11,7 +11,7 @@ This project provides a user interface to upload photos to the archive on remote
 
 
 ## Napkin Diagram
-
+![Napkin](https://github.com/airavata-courses/PingIntelligence/blob/contributor_meet/Design_Documents/napkin_diagram.PNG)
 
 ## Architecture Diagram
 ![Architecture](https://github.com/airavata-courses/PingIntelligence/blob/main/Design_Documents/architecture.png)
