@@ -74,9 +74,14 @@ The filter feature enables the user just view images which meet a certain criter
 > Install required libraries from requirements.txt
 > pip install -r requirements.txt
 
+> Create your Google Drive API credentials.json file (https://developers.google.com/drive/api/v3/quickstart/python)
+> save the credentials.json file in upload-image-microservice\uploadImage\google-drive-upload folder
+
 > Start the microservice
 > go to uploadImage folder
 > python manage.py runserver
+
+Note: First time when you run the drive-upload file, Google account will need to be verified in browser
 
 
 
