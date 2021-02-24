@@ -64,6 +64,22 @@ The filter feature enables the user just view images which meet a certain criter
 
 
 
+### Upload Image Microservice (Django)
+> cd upload-image-microservice
+
+> Open Command prompt in this directory and create virtual environment
+> python -m venv venv
+> .\venv\Scripts\activate
+
+> Install required libraries from requirements.txt
+> pip install -r requirements.txt
+
+> Start the microservice
+> go to uploadImage folder
+> python manage.py runserver
+
+
+
 
 ## Team Introduction
 
