@@ -1,6 +1,6 @@
 <p align="center">
   <img width="280" height="200"
-  src="Design_Documents/Logo/logo.JPG">
+  src="https://github.com/airavata-courses/PingIntelligence/blob/main/Design_Documents/Logo/logo.JPG">
 </p>
 
 ## Project Overview
@@ -21,10 +21,10 @@ The user can keep albums as private as a personal backup option.
 The user has the ability to browse all photos uploaded by him/her and also browse albums shared with the users by other users.
 The filter feature enables the user just view images which meet a certain criteria like pictures taken on a specific date or pictures above or below a certain resolution.</div></br>
 
-![Napkin](Design_Documents/napkin_diagram.PNG)
+![Napkin](https://github.com/airavata-courses/PingIntelligence/blob/main/Design_Documents/napkin_diagram.PNG)
 
 ## Architecture Diagram
-![Architecture](Design_Documents/architecture.png)
+![Architecture](https://github.com/airavata-courses/PingIntelligence/blob/main/Design_Documents/architecture.png)
 
 ## How to use?
 > git clone git@github.com:airavata-courses/PingIntelligence.git
