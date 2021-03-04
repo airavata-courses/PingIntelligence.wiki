@@ -22,4 +22,73 @@
 6. <a href="https://kafka.apache.org/downloads">Setting up Maven Environment</a>
 7. <a href="https://dev.mysql.com/downloads/mysql/">MySQL</a>
 
-## How to use?
+## Setting up the right directory
+> git clone git@github.com:airavata-courses/PingIntelligence.git
+
+> cd PingIntelligence/
+
+> git checkout milestone_2
+
+## Setting up each microservices and front-end
+
+### 1. API Gateway
+> cd apigateway/
+
+Install dependencies
+> npm install
+
+Start the default node server on 3001 (node gateway.js)
+> npm start
+
+### 2. Image upload Management
+> cd mainuploadmgmt/
+
+Open this directory in the IDE. Set up the Eclipse project with the pom.xml
+> Update Maven project
+
+> Run as > Clean Build
+
+Run MainuploadmgmtApplication.java file.
+
+### 3. Metadata Extraction Service
+> cd metadata-extraction-service/
+
+Open this directory in the IDE. Set up the Eclipse project with the pom.xml
+> Update Maven project
+
+> Run as > Clean Build
+
+Run UploadingFilesApplication.java file.
+
+### 4. Metadata Extraction Search
+
+
+### 5. User Management
+> cd photosquadusermgnt/
+
+Open this directory in the IDE. Set up the Eclipse project with the pom.xml
+> Update Maven project
+
+> Run as > Clean Build
+
+Run PhotosqaudusermgntApplication.java file.
+
+
+### 6. Front-end
+> cd photosquadui/
+
+> npm install
+
+> npm start
+
+Access the UI using the address:
+<a href = "http://localhost:3000/">http://localhost:3000/</a>
+
+
+### 7. Kafka (Message Broker)
+
+
+### 8. Upload to Google Drive
+> cd uploadgoogledrive/
+
+> python uploadphtotostodrive.py
