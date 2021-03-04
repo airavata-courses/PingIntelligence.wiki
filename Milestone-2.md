@@ -60,7 +60,29 @@ Open this directory in the IDE. Set up the Eclipse project with the pom.xml
 
 Run UploadingFilesApplication.java file.
 
-### 4. Metadata Extraction Search
+### 4. Metadata Extractor Search
+> cd metadataextractorsearch/
+
+set up virtual for django project
+
+> python -m venv venv
+
+source venv/scripts/activate to activate the virtual environment
+
+   on Windows
+   >.\venv\Scripts\activate
+
+download dependencies
+>   pip install -r requirements.txt
+
+migrate the database with
+>   python manage.py makemigrations
+
+  > python manage.py migrate
+
+
+in order to run the server
+>  python manage.py runserver
 
 
 ### 5. User Management
