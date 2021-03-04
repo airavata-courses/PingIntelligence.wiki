@@ -86,7 +86,7 @@ in order to run the server
 
 
 ### 5. User Management
-> cd photosquadusermgnt/
+> cd usermgnt/
 
 Open this directory in the IDE. Set up the Eclipse project with the pom.xml
 > Update Maven project
@@ -97,7 +97,7 @@ Run PhotosqaudusermgntApplication.java file.
 
 
 ### 6. Front-end
-> cd photosquadui/
+> cd ui/
 
 > npm install
 
