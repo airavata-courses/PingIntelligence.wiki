@@ -14,7 +14,7 @@
 
 ## Dependencies
 1. <a href="https://www.npmjs.com/get-npm">Node.js and npm</a>
-2. <a href="https://www.java.com/en/download/manual.jsp">Java</a>
+2. <a href="https://www.java.com/en/download/manual.jsp">Java 11</a>
 3. <a href="https://www.eclipse.org/downloads/">Eclipse</a>
 4. <a href="https://www.python.org/downloads/">Python</a>
 5. <a href="https://maven.apache.org/download.cgi">Download Maven</a> <br/>
@@ -108,6 +108,28 @@ Access the UI using the address:
 
 
 ### 7. Kafka (Message Broker)
+kafka version : kafka_2.12-2.2.0
+
+to start zookeeper : to go this path 
+18126@DESKTOP-2ORIMG7 MINGW64 ~/Downloads/kafka_2.12-2.2.0/bin/windows
+$ pwd
+/c/Users/18126/Downloads/kafka_2.12-2.2.0/bin/windows
+
+then > put below script for zookeeper
+zookeeper-server-start.bat ../../config/zookeeper.properties
+
+
+to start kafka : 
+for kafka server go to below path : 
+18126@DESKTOP-2ORIMG7 MINGW64 ~/Downloads/kafka_2.12-2.2.0/bin/windows
+$ pwd
+/c/Users/18126/Downloads/kafka_2.12-2.2.0/bin/windows
+and write for kafka start >>>> 
+
+kafka-server-start.bat ../../config/server.properties
+
+Create topic : topic name is "test"
+kafka-topics -zookeeper localhost:2181 -topic test -create  
 
 
 ### 8. Upload to Google Drive
