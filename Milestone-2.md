@@ -19,7 +19,7 @@
 4. <a href="https://www.python.org/downloads/">Python</a>
 5. <a href="https://maven.apache.org/download.cgi">Download Maven</a> <br/>
 <a href="https://maven.apache.org/install.html">Setting up Maven Environment</a>
-6. <a href="https://kafka.apache.org/downloads">Setting up Maven Environment</a>
+6. <a href="https://kafka.apache.org/downloads">Kafka</a>
 7. <a href="https://dev.mysql.com/downloads/mysql/">MySQL</a>
 
 ## Setting up the right directory
