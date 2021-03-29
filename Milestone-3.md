@@ -1,4 +1,4 @@
-TASKS:
+# TASKS:
 * Dockerized all Microservices
 * Established CI/CD pipeline using Jenkins
 * Deployed containerized microservices using Kubernetes
@@ -15,7 +15,7 @@ Our first step was to create dockerized versions of each micro-service. After th
 
 ----------------------------------------------------------------------------------------
 
-Flow
+# Flow
 * Push commit on Github repo on specific microservice branch
 * This will trigger a Jenkins build for a new docker image
 * Jenkins will also check on the test cases written for that image before pushing image on Docker Hub
@@ -24,3 +24,38 @@ Flow
 Website Deployed at: http://149.165.156.145:30030/
 
 ------------------------------------------------------
+
+# Getting Started
+
+1. To create network, router, security groups, floating IPs, key-pairs and instances
+2. Starting Instances
+3. Setup Kubernetes in each Instance
+4. Connecting Worker to Master
+5. Deploying Ping Intelligence app on Kubernetes Cluster
+
+## 1. download openrc.sh file to the instance (requirement: Linux based OS)
+## 2. Run the following command:
+      source TG-CCR180043-openrc.sh
+provide IU Jetstream password
+## 3. Create SSH Key (press enter for options)
+      ssh-keygen 
+## 4. Copy paste the below command
+      git clone https://github.com/sudip-padhye/PingIntelligence.git && cd PingIntelligence && git checkout automation-script &&
+      git clone https://github.com/zonca/jetstream_kubespray &&
+      cd jetstream_kubespray &&
+      git checkout -b branch_v2.15.0 origin/branch_v2.15.0 &&
+      cd .. &&
+      bash pingintelligence-automation-script.sh
+## 5. Enter the cluster, Setup Kubernetes Cluster and deploy app using the following command:
+      sudo su
+      git clone https://github.com/airavata-courses/PingIntelligence.git &&
+      cd PingIntelligence &&
+      git checkout kubernetes_files &&
+      kubectl apply -f ../PingIntelligence/ &&
+      sleep 100 &&
+      kubectl get pods -o wide 
+ at the end of this process, you will be able to see all the running pods on the Cluster
+
+## 6. To destroy kubernetes cluster and deallocate resources:
+      source TG-CCR180043-openrc.sh
+      bash ./inventory/kubejetstream/terraform_destroy.sh
