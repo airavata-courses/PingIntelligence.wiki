@@ -20,10 +20,10 @@ The filter feature enables the user just view images which meet a certain criter
 ![Napkin](https://github.com/airavata-courses/PingIntelligence/blob/contributor_meet/Design_Documents/napkin_diagram.PNG)
 
 ## Architecture Diagram
-![Architecture](https://github.com/airavata-courses/PingIntelligence/blob/main/Design_Documents/architecture.png)
+![Architecture](https://github.com/airavata-courses/PingIntelligence/blob/main/Design%20Documents/architecture.png)
 
 ## User Journey Diagram
-![Journey](https://github.com/airavata-courses/PingIntelligence/blob/main/Design_Documents/user_journey_diagram.png)
+![Journey](https://github.com/airavata-courses/PingIntelligence/blob/main/Design%20Documents/user_journey_diagram.png)
 
 
 ## Team Introduction
