@@ -11,7 +11,7 @@ Our first step was to create dockerized versions of each micro-service. After th
 
 ----------------------------------------------------------------------------------------
 
-![](https://github.com/airavata-courses/PingIntelligence/blob/main/Design_Documents/Milestone3.png)
+![](https://github.com/airavata-courses/PingIntelligence/blob/main/Design%20Documents/Milestone3.png)
 
 ----------------------------------------------------------------------------------------
 
