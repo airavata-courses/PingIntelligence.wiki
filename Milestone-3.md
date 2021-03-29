@@ -59,3 +59,9 @@ provide IU Jetstream password
 ## 6. To destroy kubernetes cluster and deallocate resources:
       source TG-CCR180043-openrc.sh
       bash ./inventory/kubejetstream/terraform_destroy.sh
+
+
+# Jenkins
+We have deployed our Jenkins server at: http://149.165.168.194:8080/
+Username & Password in submitted file on canvas
+
