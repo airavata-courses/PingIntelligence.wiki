@@ -18,22 +18,24 @@ Our first step was to create dockerized versions of each micro-service. After th
 # Flow
 * Push commit on Github repo on specific microservice branch
 * This will trigger a Jenkins build for a new docker image
-* Jenkins will also check on the test cases written for that image before pushing image on Docker Hub
-* Once new image is created, Jenkins will SSH to Kubernetes Server and deploy the new microservice image. This will also remove previous version of that microservice
+* Jenkins will also check on the test cases written for that image before pushing the image on Docker Hub
+* Once a new image is created, Jenkins will SSH to Kubernetes Server and deploy the new microservice image. This will also remove the previous version of that microservice
 
-Website Deployed at: http://149.165.156.145:30030/
+Website Deployed at http://149.165.156.145:30030/
 
 ------------------------------------------------------
 
 # Getting Started
 
-1. To create network, router, security groups, floating IPs, key-pairs and instances
+1. To create a network, router, security groups, floating IPs, key-pairs, and instances
 2. Starting Instances
 3. Setup Kubernetes in each Instance
 4. Connecting Worker to Master
 5. Deploying Ping Intelligence app on Kubernetes Cluster
 
-## 1. download openrc.sh file to the instance (requirement: Linux based OS)
+**Note:** In order to create another set of instances and deploying Kubernetes, you will need to deallocate previously allocated resources using Step-6 and then start afresh from Step-1.
+
+## 1. Download openrc.sh file to the Atmosphere instance/local system/VM (requirement: Linux based OS)
 ## 2. Run the following command:
       source TG-CCR180043-openrc.sh
 provide IU Jetstream password
@@ -62,7 +64,7 @@ provide IU Jetstream password
 
 
 # Jenkins
-We have deployed our Jenkins server at: http://149.165.168.194:8080/
-Username & Password in submitted file on canvas
+We have deployed our Jenkins server at http://149.165.168.194:8080/
+Username & Password in the submitted file on canvas
 
 ![](https://github.com/airavata-courses/PingIntelligence/blob/develop/Design%20Documents/Jenkins%20Dasboard.png)
