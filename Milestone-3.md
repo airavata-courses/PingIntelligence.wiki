@@ -65,3 +65,4 @@ provide IU Jetstream password
 We have deployed our Jenkins server at: http://149.165.168.194:8080/
 Username & Password in submitted file on canvas
 
+![] https://github.com/airavata-courses/PingIntelligence/blob/develop/Design%20Documents/Jenkins%20Dasboard.png
