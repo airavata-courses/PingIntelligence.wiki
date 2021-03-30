@@ -21,8 +21,12 @@ Our first step was to create dockerized versions of each micro-service. After th
 * Jenkins will also check on the test cases written for that image before pushing the image on Docker Hub
 * Once a new image is created, Jenkins will SSH to Kubernetes Server and deploy the new microservice image. This will also remove the previous version of that microservice
 
-Website Deployed at http://149.165.156.145:30030/
+Website Deployed:
+* Without Social Media Login
+http://149.165.156.145:30030/
 
+* With Social Media Login (ngrokking)
+http://72d3c0660013.ngrok.io/
 ------------------------------------------------------
 
 # Getting Started
@@ -58,13 +62,24 @@ provide IU Jetstream password
       kubectl get pods -o wide 
  at the end of this process, you will be able to see all the running pods on the Cluster
 
-## 6. To destroy kubernetes cluster and deallocate resources:
+## 6. The UI can be accessed at the URL Master-IP-Address:Port-Number. However, social media authentication services like Firebase fails to redirect to such URL. Hence, we need to resolve above raw URL using ngrok:
+      cd ..
+      sudo snap install ngrok
+      ngrok http http://149.165.156.145:30030/ --log=stdout > ngrok.log &
+      cat ngrok.log 
+ The above process will create global localhost in the form of "http://random-id-number.ngrok.io/". This new URL can be found in the output of the above 
+ cat command. This new URL can now be used after updating it in the Firebase Authorized Domain (OAuth redirects) section.
+
+## 7. To destroy kubernetes cluster and deallocate resources:
       source TG-CCR180043-openrc.sh
       bash ./inventory/kubejetstream/terraform_destroy.sh
 
 
 # Jenkins
 We have deployed our Jenkins server at http://149.165.168.194:8080/
+
 Username & Password in the submitted file on canvas
+
+If instances are created using the above method then it will have a different SSH key and the same needs to be updated in the Jenkins Credentials Section.
 
 ![](https://github.com/airavata-courses/PingIntelligence/blob/develop/Design%20Documents/Jenkins%20Dasboard.png)
