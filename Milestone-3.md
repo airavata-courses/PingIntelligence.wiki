@@ -70,9 +70,10 @@ provide IU Jetstream password
  The above process will create global localhost in the form of "http://random-id-number.ngrok.io/". This new URL can be found in the output of the above 
  cat command. This new URL can now be used after updating it in the Firebase Authorized Domain (OAuth redirects) section.
 
-## 7. To destroy kubernetes cluster and deallocate resources:
+## 7. To destroy kubernetes cluster and deallocate resources use the below commands. Before, running following commands, you need to exit the Kubernetes cluster - Master nodeby entering "exit" command. This will get back to the original Linux instance (mentioned in Step-1). Now run below commands:
       source TG-CCR180043-openrc.sh
-      bash ./inventory/kubejetstream/terraform_destroy.sh
+      cd ~/PingIntelligence/
+      bash ./jetstream_kubespray/inventory/kubejetstream/terraform_destroy.sh
 
 
 # Jenkins
