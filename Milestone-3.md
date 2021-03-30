@@ -42,7 +42,7 @@ provide IU Jetstream password
 ## 3. Create SSH Key (press enter for options)
       ssh-keygen 
 ## 4. Copy paste the below command
-      git clone https://github.com/sudip-padhye/PingIntelligence.git && cd PingIntelligence && git checkout automation-script &&
+      git clone https://github.com/airavata-courses/PingIntelligence.git && cd PingIntelligence && git checkout automation-script &&
       git clone https://github.com/zonca/jetstream_kubespray &&
       cd jetstream_kubespray &&
       git checkout -b branch_v2.15.0 origin/branch_v2.15.0 &&
