@@ -26,7 +26,7 @@ Website Deployed:
 http://149.165.156.145:30030/
 
 * With Social Media Login (ngrokking)
-http://9c99585fe7ba.ngrok.io/
+http://a7b7376421a0.ngrok.io/
 ------------------------------------------------------
 
 # Getting Started
