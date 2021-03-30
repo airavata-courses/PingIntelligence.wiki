@@ -26,7 +26,7 @@ Website Deployed:
 http://149.165.156.145:30030/
 
 * With Social Media Login (ngrokking)
-http://72d3c0660013.ngrok.io/
+http://9c99585fe7ba.ngrok.io/
 ------------------------------------------------------
 
 # Getting Started
@@ -64,8 +64,11 @@ provide IU Jetstream password
 
 ## 6. The UI can be accessed at the URL Master-IP-Address:Port-Number. However, social media authentication services like Firebase fails to redirect to such URL. Hence, we need to resolve above raw URL using ngrok:
       cd ..
-      sudo snap install ngrok
-      ngrok http http://149.165.156.145:30030/ --log=stdout > ngrok.log &
+      curl --output ngrok.zip https://bin.equinox.io/c/4VmDzA7iaHb/ngrok-stable-linux-amd64.zip
+      unzip ngrok.zip
+      rm -rf ngrok.zip
+      ./ngrok authtoken 1pt9BqUMTvfmK5n1FVrDQ1iu1d4_g96yAVNGfNwJaAq4zcSh
+      ./ngrok http http://149.165.156.145:30030/ --log=stdout > ngrok.log &
       cat ngrok.log 
  The above process will create global localhost in the form of "http://random-id-number.ngrok.io/". This new URL can be found in the output of the above 
  cat command. This new URL can now be used after updating it in the Firebase Authorized Domain (OAuth redirects) section.
