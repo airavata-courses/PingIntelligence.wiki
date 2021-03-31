@@ -25,8 +25,8 @@ Website Deployed:
 * Without Social Media Login
 http://149.165.156.145:30030/
 
-* With Social Media Login (ngrokking)
-http://a7b7376421a0.ngrok.io/
+* With Social Media Login (which redirected to the above URL)
+http://pingintelligence.cf/
 ------------------------------------------------------
 
 # Getting Started
@@ -62,18 +62,7 @@ provide IU Jetstream password
       kubectl get pods -o wide 
  at the end of this process, you will be able to see all the running pods on the Cluster
 
-## 6. The UI can be accessed at the URL Master-IP-Address:Port-Number. However, social media authentication services like Firebase fails to redirect to such URL. Hence, we need to resolve above raw URL using ngrok:
-      cd ..
-      curl --output ngrok.zip https://bin.equinox.io/c/4VmDzA7iaHb/ngrok-stable-linux-amd64.zip
-      unzip ngrok.zip
-      rm -rf ngrok.zip
-      ./ngrok authtoken 1pt9BqUMTvfmK5n1FVrDQ1iu1d4_g96yAVNGfNwJaAq4zcSh
-      ./ngrok http http://149.165.156.145:30030/ --log=stdout > ngrok.log &
-      cat ngrok.log 
- The above process will create global localhost in the form of "http://random-id-number.ngrok.io/". This new URL can be found in the output of the above 
- cat command. This new URL can now be used after updating it in the Firebase Authorized Domain (OAuth redirects) section.
-
-## 7. To destroy kubernetes cluster and deallocate resources use the below commands. Before, running following commands, you need to exit the Kubernetes cluster - Master nodeby entering "exit" command. This will get back to the original Linux instance (mentioned in Step-1). Now run below commands:
+## 6. To destroy the Kubernetes cluster and deallocate resources use the below commands. Before, running the following commands, you need to exit the Kubernetes cluster - Master node by entering "exit" command. This will get back to the original Linux instance (mentioned in Step-1). Now run the below commands:
       source TG-CCR180043-openrc.sh
       cd ~/PingIntelligence/
       bash ./jetstream_kubespray/inventory/kubejetstream/terraform_destroy.sh
