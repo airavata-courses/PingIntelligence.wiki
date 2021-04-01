@@ -26,7 +26,7 @@ Website Deployed:
 http://149.165.156.145:30030/
 
 * With Social Media Login (which redirected to the above URL)
-http://692d2c059540.ngrok.io/
+http://bf1cff41e8a9.ngrok.io/
 ------------------------------------------------------
 
 # Getting Started
