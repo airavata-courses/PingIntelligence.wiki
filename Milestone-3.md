@@ -61,8 +61,27 @@ provide IU Jetstream password
       sleep 100 &&
       kubectl get pods -o wide 
  at the end of this process, you will be able to see all the running pods on the Cluster
+## 6. Ngrokking Step (for Social Media Login)
+      cd ..
+      curl -o ngrok.zip https://bin.equinox.io/c/4VmDzA7iaHb/ngrok-stable-linux-amd64.zip
+      unzip ngrok.zip
+      rm -rf ngrok.zip
+      ./ngrok authtoken <ENTER-YOUR-TOKEN-HERE>
+      vi .ngrok2/ngrok.yml
 
-## 6. To destroy the Kubernetes cluster and deallocate resources use the below commands. Before, running the following commands, you need to exit the Kubernetes cluster - Master node by entering "exit" command. This will get back to the original Linux instance (mentioned in Step-1). Now run the below commands:
+      <<ENTER BELOW CONTENTS INTO THE FILE>>
+      authtoken: <VERIFY-THIS-TOKEN-IS-SAME-ENTERED-EARLIER>
+      tunnels:
+        default:
+          proto: http
+          addr:  http://149.165.156.145:30030
+      <ESC> + :wq
+
+      nohup ./ngrok http http://149.165.156.145:30030 -log=stdout > ngrok.log &
+      cat ngrok.log
+ Your will the ngrokked version of your URL. You can further update Firebase "Authorized Domain" section with this new URL and subsequently start using 
+ it.
+## 7. To destroy the Kubernetes cluster and deallocate resources use the below commands. Before, running the following commands, you need to exit the Kubernetes cluster - Master node by entering "exit" command. This will get back to the original Linux instance (mentioned in Step-1). Now run the below commands:
       source TG-CCR180043-openrc.sh
       cd ~/PingIntelligence/
       bash ./jetstream_kubespray/inventory/kubejetstream/terraform_destroy.sh
