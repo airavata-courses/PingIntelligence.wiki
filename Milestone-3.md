@@ -52,6 +52,7 @@ provide IU Jetstream password
       git checkout -b branch_v2.15.0 origin/branch_v2.15.0 &&
       cd .. &&
       bash pingintelligence-automation-script.sh
+ The above set of commands will take around 15-20 minutes to complete the execution.
 ## 5. Enter the cluster, Setup Kubernetes Cluster and deploy app using the following command:
       sudo su
       git clone https://github.com/airavata-courses/PingIntelligence.git &&
