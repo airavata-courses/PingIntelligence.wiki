@@ -26,7 +26,7 @@ Website Deployed:
 http://149.165.156.145:30030/
 
 * With Social Media Login (which redirected to the above URL)
-http://pingintelligence.cf/  **OR**  http://bf1cff41e8a9.ngrok.io/
+http://pingintelligence.cf/  **OR**  http://cbd8d94eeca7.ngrok.io/
 ------------------------------------------------------
 
 # Getting Started
