@@ -91,7 +91,16 @@ provide IU Jetstream password
 # Jenkins
 We have deployed our Jenkins server at http://149.165.168.194:8080/
 
-Username & Password in the submitted file on canvas
+Username & Password in the submitted file on canvas. Branches monitored by the Jenkins server are as follows:
+1. dockerized_upload_management
+2. dockerized_upload_google
+3. dockerized_user_management
+4. dockerized_ui
+5. dockerized_metadata_search
+6. dockerized_gateway
+7. dockerized_consumer_queue1
+8. dockerized_consumer_queue
+
 
 If instances are created using the above method then it will have a different SSH key and the same needs to be updated in the Jenkins Credentials Section.
 
