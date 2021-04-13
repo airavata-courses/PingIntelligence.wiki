@@ -92,14 +92,14 @@ provide IU Jetstream password
 We have deployed our Jenkins server at http://149.165.168.194:8080/
 
 Username & Password in the submitted file on canvas. Branches monitored by the Jenkins server are as follows:
-1. dockerized_upload_management
-2. dockerized_upload_google
-3. dockerized_user_management
-4. dockerized_ui
-5. dockerized_metadata_search
-6. dockerized_gateway
-7. dockerized_consumer_queue1
-8. dockerized_consumer_queue
+1. <a href="https://github.com/airavata-courses/PingIntelligence/tree/dockerized_upload_management">dockerized_upload_management</a>
+2. <a href="https://github.com/airavata-courses/PingIntelligence/tree/dockerized_upload_google">dockerized_upload_google</a>
+3. <a href="https://github.com/airavata-courses/PingIntelligence/tree/dockerized_user_management">dockerized_user_management</a>
+4. <a href="https://github.com/airavata-courses/PingIntelligence/tree/dockerized_ui">dockerized_ui</a>
+5. <a href="https://github.com/airavata-courses/PingIntelligence/tree/dockerized_metadata_search">dockerized_metadata_search</a>
+6. <a href="https://github.com/airavata-courses/PingIntelligence/tree/dockerized_gateway">dockerized_gateway</a>
+7. <a href="https://github.com/airavata-courses/PingIntelligence/tree/dockerized_consumer_queue1">dockerized_consumer_queue1</a>
+8. <a href="https://github.com/airavata-courses/PingIntelligence/tree/dockerized_consumer_queue">dockerized_consumer_queue</a>
 
 
 If instances are created using the above method then it will have a different SSH key and the same needs to be updated in the Jenkins Credentials Section.
