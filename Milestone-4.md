@@ -18,7 +18,11 @@
 4. Configuring Jmeter web-browser certificate and localhost proxy
 5. Storing images into the Jmeter bin folder
 
-We have tested for various replica count and user counts. Our <a href="https://github.com/airavata-courses/PingIntelligence/tree/jmeter-testing/spike-testing-results">test results</a> are grouped hierarchically along the replica-count and user-count. The results consist of the following data:
+We have made use of Jmeter UI for defining thread groups, cache, listeners, and other parameterization. However, tests are run using the bash shell command:
+
+      ./jmeter -n -t <JMX-file-path> -l <results.csv-generation-file-path> -e -o <report-generation-file-path>
+
+We have tested for various replica counts and user counts. Our <a href="https://github.com/airavata-courses/PingIntelligence/tree/jmeter-testing/spike-testing-results">test results</a> are grouped hierarchically along the replica-count and user-count. The results consist of the following data:
 1. **JMX file:** Jmeter test file
 2. **credentials.csv:** user credentials used for testing users
 3. **index.html:** web page to display test statistics and graphs
@@ -27,13 +31,13 @@ We have tested for various replica count and user counts. Our <a href="https://g
 ## Load Testing
 For 4 replicas of our Kubernetes microservices, we observed the following throughput graphs for 100, 500, and 1000 users.
 
-### 100 users
+#### 100 users
 ![](https://github.com/airavata-courses/PingIntelligence/blob/jmeter-testing/screenshots/load%20testing/100%20users.JPG)
 
-### 500 users
+#### 500 users
 ![](https://github.com/airavata-courses/PingIntelligence/blob/jmeter-testing/screenshots/load%20testing/500%20users.JPG)
 
-### 1000 users
+#### 1000 users
 ![](https://github.com/airavata-courses/PingIntelligence/blob/jmeter-testing/screenshots/load%20testing/1000%20users.JPG)
 
 <Description here>
@@ -75,7 +79,7 @@ To measure the fault tolerance of our system we made use of Kubemonkey (<a href=
       helm install -name my-release kubemonkey -f kube-monkey/helm/kubemonkey/values.yaml &&
       kubectl apply -f PingIntelligence/kubemonkey-config.yaml
 
-The above code enables kubemonkey to monitor the default namespace, kills 3 random service replicas with a frequency of daily run (Scheduling runs at 8am and pods are destroyed from 10 am-4 pm). 
+The above code enables kubemonkey to monitor the default namespace, kills 3 random service replicas with a frequency of daily run (Scheduling runs at 8 am and pods are destroyed from 10 am-4 pm). 
 
 <Jmeter performance after pod destroying>
 
