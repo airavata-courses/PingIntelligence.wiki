@@ -112,7 +112,16 @@ To measure the fault tolerance of our system we made use of Kubemonkey (<a href=
 
 The above code enables kubemonkey to monitor the default namespace, kills 3 random service replicas with a frequency of daily run (Scheduling runs at 8 am and pods are destroyed from 10 am - 4 pm). 
 
----Jmeter performance after pod destroying---
+We have tested for 3-replicas and for users (100, 500 & 1000). Below are our test results:
+
+##### 100 users
+![](https://github.com/airavata-courses/PingIntelligence/blob/jmeter-testing/screenshots/fault-tolerance/100%20users.JPG)
+
+##### 500 users
+![](https://github.com/airavata-courses/PingIntelligence/blob/jmeter-testing/screenshots/fault-tolerance/500%20users.JPG)
+
+##### 1000 users
+![](https://github.com/airavata-courses/PingIntelligence/blob/jmeter-testing/screenshots/fault-tolerance/1000%20users.JPG)
 
 **Architectural Changes:**
 We have added <a href="https://kubernetes.io/docs/concepts/workloads/controllers/replicaset/">ReplicaSet</a> along with <a href="https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/">Horizontal Pod Autoscaler (HPA)</a> for auto-scaling replicas of each microservice. This ensures the system is fault-tolerant. The command to check already deployed replica sets is:
