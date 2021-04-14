@@ -40,8 +40,8 @@ For 3 replicas of our Kubernetes microservices, we observed the following throug
 #### 1000 users
 ![](https://github.com/airavata-courses/PingIntelligence/blob/jmeter-testing/screenshots/load%20testing/1000%20users.JPG)
 
-## Description here
-The system can handle 300 users within 100 second period all accessing the application simultaneously.
+## Description
+The system can handle 300 users within 100 seconds period accessing the application simultaneously.
 
 
 
@@ -81,7 +81,7 @@ The system can handle 300 users within 100 second period all accessing the appli
 Considering a ramp-up time of 100 seconds for all scenarios.
 
 With 3 replicas:
-System was able to handle approximately 300 users. (If we increased the ramp-up period, we can go upto 1000 users)
+The system was able to handle approximately 300 users. (If we increased the ramp-up period, we can go up to 1000 users)
 
 With 4 replicas:
 Around 500 users can access the application simultaneously.
@@ -89,8 +89,8 @@ Around 500 users can access the application simultaneously.
 With 5 replicas:
 In a span of 100 seconds, around 850 users were able to access the application.
 
-As expected we observe that, with an increase in the number of replica instances of various microservices, the system can handle more traffic and more users. This can be achieved by a simple scaling-up command listed below. The most accessed service is user-management, responsible for user authentication.
-So rather than scaling up all microservices, we need to scale user-management to 8 replicas and keep others as required.
+As expected we observe that, with an increase in the number of replica instances of various microservices, the system can handle more traffic and more users. This can be achieved by a simple scaling-up command listed below. The most accessed service is user management, responsible for user authentication.
+So rather than scaling up all microservices, we need to scale user management to 8 replicas and keep others as required.
 
 Scaling-up command:
 
