@@ -85,7 +85,7 @@ Scaling-down command:
 
       kubectl scale deployment <deployment-name> --replicas=<lower-replica-number> -n <namespace>
 
----system capacity limit---
+**System capacity limit:** 300 users in 10 seconds ramp-up time on a single instance of MySQL database (bottleneck). 
 
 **Improvements:**
 1. Scaling up the replicas increases the performance of the system
@@ -110,15 +110,11 @@ To measure the fault tolerance of our system we made use of Kubemonkey (<a href=
       helm install -name my-release kubemonkey -f kube-monkey/helm/kubemonkey/values.yaml &&
       kubectl apply -f PingIntelligence/kubemonkey-config.yaml
 
-The above code enables kubemonkey to monitor the default namespace, kills 3 random service replicas with a frequency of daily run (Scheduling runs at 8 am and pods are destroyed from 10 am-4 pm). 
+The above code enables kubemonkey to monitor the default namespace, kills 3 random service replicas with a frequency of daily run (Scheduling runs at 8 am and pods are destroyed from 10 am - 4 pm). 
 
 ---Jmeter performance after pod destroying---
 
-Architectural Changes:
-1. Deploying Kafka, Zookeeper, MySQL, consumer-queue1 & consumer-queue2 into another namespace that is blacklisted by Kube-monkey
-2. Establishing communication between pods of different namespaces (default and other).
-3. Introducing Replication controller/ReplicaSet along with Horizontal Pod Autoscaler (HPA).
+**Architectural Changes:**
+We have added <a href="https://kubernetes.io/docs/concepts/workloads/controllers/replicaset/">ReplicaSet</a> along with <a href="https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/">Horizontal Pod Autoscaler (HPA)</a> for auto-scaling replicas of each microservice. This ensures the system is fault-tolerant. The command to check already deployed replica sets is:
 
-https://kubernetes.io/docs/concepts/workloads/controllers/replicaset/
-
-https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller/
+      kubectl get rs
