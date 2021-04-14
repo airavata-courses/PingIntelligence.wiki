@@ -45,7 +45,35 @@ For 4 replicas of our Kubernetes microservices, we observed the following throug
 
 ## Spike Testing
 
----graphs---
+#### Replica - 3
+##### 100 users
+![](https://github.com/airavata-courses/PingIntelligence/blob/jmeter-testing/screenshots/spike%20testing/replica-3/100%20users.JPG)
+
+##### 500 users
+![](https://github.com/airavata-courses/PingIntelligence/blob/jmeter-testing/screenshots/spike%20testing/replica-3/500%20users.JPG)
+
+##### 1000 users
+![](https://github.com/airavata-courses/PingIntelligence/blob/jmeter-testing/screenshots/spike%20testing/replica-3/1000%20users.JPG)
+
+#### Replica - 4
+##### 100 users
+![](https://github.com/airavata-courses/PingIntelligence/blob/jmeter-testing/screenshots/spike%20testing/replica-4/100%20users.JPG)
+
+##### 500 users
+![](https://github.com/airavata-courses/PingIntelligence/blob/jmeter-testing/screenshots/spike%20testing/replica-4/500%20users.JPG)
+
+##### 1000 users
+![](https://github.com/airavata-courses/PingIntelligence/blob/jmeter-testing/screenshots/spike%20testing/replica-4/1000%20users.JPG)
+
+#### Replica - 5
+##### 100 users
+![](https://github.com/airavata-courses/PingIntelligence/blob/jmeter-testing/screenshots/spike%20testing/replica-5/100%20users.JPG)
+
+##### 500 users
+![](https://github.com/airavata-courses/PingIntelligence/blob/jmeter-testing/screenshots/spike%20testing/replica-5/500%20users.JPG)
+
+##### 1000 users
+![](https://github.com/airavata-courses/PingIntelligence/blob/jmeter-testing/screenshots/spike%20testing/replica-5/1000%20users.JPG)
 
 ---Description---
 
@@ -59,7 +87,9 @@ Scaling-down command:
 
 ---system capacity limit---
 
----Improvements---
+**Improvements:**
+1. Scaling up the replicas increases the performance of the system
+2. Increasing Kubernetes worker nodes
 
 
 ## Measuring Fault Tolerance
