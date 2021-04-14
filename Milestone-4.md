@@ -29,7 +29,7 @@ We have tested for various replica counts and user counts. Our <a href="https://
 4. **results.csv:** test summary report
 
 ## Load Testing
-For 4 replicas of our Kubernetes microservices, we observed the following throughput graphs for 100, 500, and 1000 users.
+For 3 replicas of our Kubernetes microservices, we observed the following throughput graphs for 100, 500, and 1000 users.
 
 #### 100 users
 ![](https://github.com/airavata-courses/PingIntelligence/blob/jmeter-testing/screenshots/load%20testing/100%20users.JPG)
@@ -40,7 +40,9 @@ For 4 replicas of our Kubernetes microservices, we observed the following throug
 #### 1000 users
 ![](https://github.com/airavata-courses/PingIntelligence/blob/jmeter-testing/screenshots/load%20testing/1000%20users.JPG)
 
----Description here---
+## Description here
+The system can handle 300 users within 100 second period all accessing the application simultaneously.
+
 
 
 ## Spike Testing
