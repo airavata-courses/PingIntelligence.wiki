@@ -18,6 +18,12 @@
 4. Configuring Jmeter web-browser certificate and localhost proxy
 5. Storing images into the Jmeter bin folder
 
+We have tested for various replica count and user counts. Our <a href="https://github.com/airavata-courses/PingIntelligence/tree/jmeter-testing/spike-testing-results">test results</a> are grouped hierarchically along the replica-count and user-count. The results consist of the following data:
+1. **JMX file:** Jmeter test file
+2. **credentials.csv:** user credentials used for testing users
+3. **index.html:** web page to display test statistics and graphs
+4. **results.csv:** test summary report
+
 ## Load Testing
 For 4 replicas of our Kubernetes microservices, we observed the following throughput graphs for 100, 500, and 1000 users.
 
