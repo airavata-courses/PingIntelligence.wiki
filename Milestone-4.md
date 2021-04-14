@@ -142,3 +142,5 @@ We have tested for 3-replicas and for users (100, 500 & 1000). Below are our tes
 We have added <a href="https://kubernetes.io/docs/concepts/workloads/controllers/replicaset/">ReplicaSet</a> along with <a href="https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/">Horizontal Pod Autoscaler (HPA)</a> for auto-scaling replicas of each microservice. This ensures the system is fault-tolerant. The command to check already deployed replica sets is:
 
       kubectl get rs
+
+![](https://github.com/airavata-courses/PingIntelligence/blob/jmeter-testing/screenshots/replicasets.JPG)
