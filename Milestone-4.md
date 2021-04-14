@@ -40,7 +40,7 @@ For 3 replicas of our Kubernetes microservices, we observed the following throug
 #### 1000 users
 ![](https://github.com/airavata-courses/PingIntelligence/blob/jmeter-testing/screenshots/load%20testing/1000%20users.JPG)
 
-## Description
+**Description:**
 The system can handle 300 users within 100 seconds period accessing the application simultaneously.
 
 
@@ -77,7 +77,7 @@ The system can handle 300 users within 100 seconds period accessing the applicat
 ##### 1000 users
 ![](https://github.com/airavata-courses/PingIntelligence/blob/jmeter-testing/screenshots/spike%20testing/replica-5/1000%20users.JPG)
 
-## Description
+**Description:**
 Considering a ramp-up time of 100 seconds for all scenarios.
 
 With 3 replicas:
