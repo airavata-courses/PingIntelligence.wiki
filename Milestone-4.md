@@ -40,13 +40,14 @@ For 4 replicas of our Kubernetes microservices, we observed the following throug
 #### 1000 users
 ![](https://github.com/airavata-courses/PingIntelligence/blob/jmeter-testing/screenshots/load%20testing/1000%20users.JPG)
 
-<Description here>
+---Description here---
 
 
 ## Spike Testing
 
-<2-3 graphs>
-<Description>
+---graphs---
+
+---Description---
 
 Scaling-up command:
 
@@ -56,9 +57,9 @@ Scaling-down command:
 
       kubectl scale deployment <deployment-name> --replicas=<lower-replica-number> -n <namespace>
 
-<system capacity limit>
+---system capacity limit---
 
-<Improvements>
+---Improvements---
 
 
 ## Measuring Fault Tolerance
@@ -81,7 +82,7 @@ To measure the fault tolerance of our system we made use of Kubemonkey (<a href=
 
 The above code enables kubemonkey to monitor the default namespace, kills 3 random service replicas with a frequency of daily run (Scheduling runs at 8 am and pods are destroyed from 10 am-4 pm). 
 
-<Jmeter performance after pod destroying>
+---Jmeter performance after pod destroying---
 
 Architectural Changes:
 1. Deploying Kafka, Zookeeper, MySQL, consumer-queue1 & consumer-queue2 into another namespace that is blacklisted by Kube-monkey
