@@ -57,7 +57,7 @@ Dependencies:
 2. <a href="https://github.com/asobti/kube-monkey">kube-monkey (Chaos Engineering)</a>
 3. <a href="https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller/">Kubernetes Replication Controller</a>
 
-To measure the fault tolerance of our system we made use of Kubemonkey (Chaos Engineering) concept. Following is the code to install helm & kubemonkey:
+To measure the fault tolerance of our system we made use of Kubemonkey (<a href="https://en.wikipedia.org/wiki/Chaos_engineering">Chaos Engineering</a>) concept. Following is the code to install helm & kubemonkey:
 
       cd PingIntelligence &&
       git checkout automation-script &&
