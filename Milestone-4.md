@@ -12,7 +12,7 @@
       sudo apt-get install zip &&
       sudo apt-get install unzip
 
-1. Installing <a href="http://jmeter.apache.org/download_jmeter.cgi?src=www.discoversdk.com">Jmeter</a>
+1. Installing <a href="https://mirrors.sonic.net/apache//jmeter/binaries/apache-jmeter-5.4.1.zip">Jmeter</a>
 2. Dependencies: <a href="https://jmeter-plugins.org/?search=jpgc-casutg">Concurrent Thread Groups</a>
 3. Enabling Jmeter Cache Storage 
 4. Configuring Jmeter certificate and localhost proxy
