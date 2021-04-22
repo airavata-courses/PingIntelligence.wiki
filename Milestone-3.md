@@ -39,6 +39,19 @@ http://pingintelligence.cf/  **OR**  http://cbd8d94eeca7.ngrok.io/
 
 **Note:** In order to create another set of instances and deploying Kubernetes, you will need to deallocate previously allocated resources using Step-6 and then start afresh from Step-1.
 
+Prerequisite:
+You need to modify several kubespray files for configuring IU/TACC cloud details.
+1. <a href="https://github.com/airavata-courses/PingIntelligence/blob/automation-script/cluster.tfvars">cluster.tfvars</a>
+- Modify Master Node IP. Put you Master Node Floating IP.
+- Modify External Net as required
+- Modify availability zones based on deploying on IU/TACC
+
+2. <a href="https://github.com/airavata-courses/PingIntelligence/blob/automation-script/k8s-cluster.yml">k8s-cluster.yml</a>
+- Modify Supplementary address in SSL keys. Put you Master Node Floating IP.
+
+3. <a href="https://github.com/airavata-courses/PingIntelligence/blob/automation-script/pingintelligence-automation-script.sh">Automation Script</a>
+- Modify IP and put Master Node's Floating IP.
+
 ## 1. Download openrc.sh file to the Atmosphere instance/local system/VM (requirement: Linux based OS)
 ## 2. Run the following command:
       source TG-CCR180043-openrc.sh
