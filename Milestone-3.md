@@ -77,6 +77,7 @@ provide IU Jetstream password
  at the end of this process, you will be able to see all the running pods on the Cluster
 ## 6. Ngrokking Step (for Social Media Login)
       cd ..
+      sudo apt install zip unzip
       curl -o ngrok.zip https://bin.equinox.io/c/4VmDzA7iaHb/ngrok-stable-linux-amd64.zip
       unzip ngrok.zip
       rm -rf ngrok.zip
