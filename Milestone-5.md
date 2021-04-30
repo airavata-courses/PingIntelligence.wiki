@@ -10,3 +10,10 @@
 
 #### Challenges:
 *  Running Kiali Dashboard (CusterIP -> LoadBalancer)
+
+## Blue - Green Deployment
+
+Used HAProxy Server
+
+Assumption: IU/TACC clusters may go down but HAProxy Server won’t fail
+
