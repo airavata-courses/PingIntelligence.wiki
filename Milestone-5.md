@@ -13,7 +13,16 @@
 
 ## Blue - Green Deployment
 
-Used HAProxy Server
+Used HAProxy Server for managing TACC and IU VMs for blue-green deployments.
 
-Assumption: IU/TACC clusters may go down but HAProxy Server won’t fail
+Assumption: IU/TACC clusters may go down but HAProxy Server won’t fail.
+#### Advantages of using HA proxy Server
+* Free, Open-source.
+* Provides high-availability load balancer and proxy server across multiple servers.
 
+#### Challenges faced:
+* Configuring HAproxy (port conflicts with nginx)
+* Extracting & loading DB states
+* Identifying reasons of failover
+* Building shell script for continuous monitoring using
+HAProxy Server
