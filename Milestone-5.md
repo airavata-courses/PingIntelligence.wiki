@@ -51,7 +51,7 @@ In order to achieve blue-green deployment, we have created bash scripts that mak
 
 The <a href="https://github.com/airavata-courses/PingIntelligence/blob/blue-green-deployment/haproxy-server/monitor_script.sh">Monitor Script</a> present at "**149.165.172.138**" runs continuously. It monitors for any failure in IU (blue deployment). If it detects any then the Database states are extracted and loaded onto the TACC server (Green deployment). Later, the HAproxy redirects the URL from IU's master node to TACC's master node. Similarly, if any failure occurs on TACC then control will switch from TACC to IU. 
 
-Hence, at any given point of time, both IU & TACC are up & running. The HAproxy URL to access it is: http://149.165.172.138/
+Hence, at any given point in time, both IU & TACC are up & running. The HAproxy URL to access it is: http://149.165.172.138/
 
 Assumption: IU/TACC clusters may go down but HAProxy Server won’t fail.
 
@@ -65,7 +65,7 @@ Assumption: IU/TACC clusters may go down but HAProxy Server won’t fail.
 * Identifying reasons for failover
 * Building shell script for continuous monitoring using HAProxy Server
 
-The HAproxy status can also be monitored using HAproxy dashboard using the <a href="http://149.165.172.138:8080/stats">link</a>.
+The HAproxy status can be monitored using HAproxy dashboard using the <a href="http://149.165.172.138:8080/stats">link</a>.
 
 **Username**: ubuntu
 
@@ -74,12 +74,13 @@ The HAproxy status can also be monitored using HAproxy dashboard using the <a hr
 Below is the snapshot of the dashboard:
 ![](https://github.com/airavata-courses/PingIntelligence/blob/blue-green-deployment/pics/haproxy_dashboard.JPG)
 
-Below are the links we referred to know the possible disruptions and we tried to address the same using these scripts:
+Below are the links we referred to know the possible disruptions and we tried to address the same using the scripts mentioned above:
 1. https://kubernetes.io/docs/concepts/workloads/pods/disruptions/
 2. https://kubernetes.io/docs/concepts/architecture/nodes/#condition
 3. https://istio.io/latest/docs/ops/diagnostic-tools/proxy-cmd/#:~:text=STALE%20means%20that%20Istiod%20has,a%20bug%20with%20Istio%20itself.
+4. http://www.haproxy.org/
 
-Another alternative that we thought of was the KeepAliveD package. The advantage of using that is it does not require additional instances and redirection is done automatically (without the need to write the script). Redirection is done using mechanisms: VIP (Virtual IP), VRRP (Virtual Router Redundancy Protocol), Heartbeat (to elect the next Master node in case the current master fails). The Master node is elected from a set of Backup nodes based on the configured priority. The only challenge we faced is to know the status of the Master node (when does the control shift from master to backup using the Health-checkup script). Hence, we went ahead with HAproxy.
+Another alternative that we thought of was the <a href="https://keepalived.readthedocs.io/en/latest/introduction.html">KeepAliveD</a> package. The advantage of using that is it does not require additional instances and redirection is done automatically (without the need to write the script). Redirection is done using mechanisms: VIP (Virtual IP), VRRP (Virtual Router Redundancy Protocol), Heartbeat (to elect the next Master node in case the current master fails). The Master node is elected from a set of Backup nodes based on the configured priority. The only challenge we faced is to know the status of the Master node (when does the control shift from master to backup using the Health-checkup script). Hence, we went ahead with HAproxy.
 
 ## Testing the Failover
 
@@ -92,4 +93,4 @@ Similarly, we tested TACC to IU failover using another possibility (deleting all
       kubectl delete deployment --all
 
 
-With both failovers, we observed successful transition of control intially from IU -> TACC and then TACC -> IU (by maintaining the database states). 
+With both failovers, we observed a successful transition of control initially from IU -> TACC and then TACC -> IU (by maintaining the database states). 
