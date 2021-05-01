@@ -65,15 +65,30 @@ Assumption: IU/TACC clusters may go down but HAProxy Server won’t fail.
 * Building shell script for continuous monitoring using HAProxy Server
 
 The HAproxy status can also be monitored using HAproxy dashboard using the <a href="http://149.165.172.138:8080/stats">link</a>.
-Username: ubuntu
-Password: ubuntu
+
+**Username**: ubuntu
+
+**Password**: ubuntu
 
 Below is the snapshot of the dashboard:
 ![](https://github.com/airavata-courses/PingIntelligence/blob/blue-green-deployment/pics/haproxy_dashboard.JPG)
 
-Below are the links we referred to know the possible disruptions and tried to address the same using these scripts:
+Below are the links we referred to know the possible disruptions and we tried to address the same using these scripts:
 1. https://kubernetes.io/docs/concepts/workloads/pods/disruptions/
 2. https://kubernetes.io/docs/concepts/architecture/nodes/#condition
 3. https://istio.io/latest/docs/ops/diagnostic-tools/proxy-cmd/#:~:text=STALE%20means%20that%20Istiod%20has,a%20bug%20with%20Istio%20itself.
 
 Another alternative that we thought of was the KeepAliveD package. The advantage of using that is it does not require additional instances and redirection is done automatically (without the need to write the script). Redirection is done using mechanisms: VIP (Virtual IP), VRRP (Virtual Router Redundancy Protocol), Heartbeat (to elect the next Master node in case the current master fails). The Master node is elected from a set of Backup nodes based on the configured priority. The only challenge we faced is to know the status of the Master node (when does the control shift from master to backup using the Health-checkup script). Hence, we went ahead with HAproxy.
+
+## Testing the Failover
+
+We tested the failover from IU to TACC by pausing the worker node - 2. This lead to disruption of service provided by pods present in node-2.
+
+![](https://github.com/airavata-courses/PingIntelligence/blob/blue-green-deployment/pics/pausing_worker_node.JPG)
+
+Similarly, we tested TACC to IU failover using another possibility (deleting all pods from the Kubernetes cluster).
+
+      kubectl delete deployment --all
+
+
+With both failovers, we observed successful transition of control intially from IU -> TACC and then TACC -> IU (by maintaining the database states). 
