@@ -3,6 +3,7 @@
 * Installing Istio (Service Mesh) on both IU & TACC
 * Modifying Jenkins pipeline to deploy latest versions to both IU & TACC (for keeping both in sync)
 * Switching between TACC and IU VMs with no disruption of services over Network Failure using “blue-green” deployments.
+* Testing failover
 ----------------------------------------------------------------------------------------
 
 ## Deploying Kubernetes cluster on TACC & creating a new instance for HAproxy
