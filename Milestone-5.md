@@ -55,6 +55,11 @@ Hence, at any given point in time, both IU & TACC are up & running. The HAproxy 
 
 Assumption: IU/TACC clusters may go down but HAProxy Server won’t fail.
 
+#### Control Flow:
+
+![](https://github.com/airavata-courses/PingIntelligence/blob/blue-green-deployment/pics/blue_green_deployment_controlflow.png)
+
+
 #### Advantages of using HA Proxy Server
 * Free, Open-source.
 * Provides high-availability load balancer and proxy server across multiple servers.
